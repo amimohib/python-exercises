@@ -14,3 +14,5 @@ This repository contains beginner-level Python exercises for the AI 271 - Progra
 4. Run the notebook cells from top to bottom using **Run All**.
 
 You can also open the notebook with Jupyter Notebook or JupyterLab.
+
+The notebook includes examples and outputs for all seven assignment questions.
