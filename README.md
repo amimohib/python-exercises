@@ -16,3 +16,5 @@ This repository contains beginner-level Python exercises for the AI 271 - Progra
 You can also open the notebook with Jupyter Notebook or JupyterLab.
 
 The notebook includes examples and outputs for all seven assignment questions.
+
+Each question is solved in its own cell with simple code.
